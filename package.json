@@ -1,8 +1,11 @@
 {
-  "name": "minecraft-bedrock-education-mcp",
+  "name": "@iflow-mcp/mming-lab-minecraft-bedrock-education-mcp",
   "version": "1.0.0",
   "description": "TypeScript-based MCP server for controlling Minecraft Bedrock Edition and Education Edition via WebSocket with hierarchical tools for player, agent, world, and building operations",
   "main": "dist/server.js",
+  "bin": {
+    "iflow-mcp-mming-lab-minecraft-bedrock-education-mcp": "dist/server.js"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Mming-Lab/minecraft-bedrock-education-mcp.git"
